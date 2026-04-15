@@ -37,10 +37,17 @@ Generative AI engineer focused on building intelligent systems powered by LLMs. 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">HeyPDF - Multi-PDF AI Question Answering System</h3>
-      <p align="center">
-        A generative AI application that enables users to query multiple PDF documents using LLM-powered semantic search.
-      </p>
+      <div align="center">
+        <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:1d4ed8,100:7c3aed&height=90&section=header&text=HeyPDF&fontSize=32&fontColor=eaf2ff&animation=fadeIn" alt="HeyPDF banner" />
+        <br />
+        <img src="https://img.shields.io/badge/Multi--PDF_AI_QA-08111f?style=for-the-badge&logo=googledocs&logoColor=8BD5FF" alt="HeyPDF label" />
+        <img src="https://img.shields.io/badge/RAG_Pipeline-08111f?style=for-the-badge&logo=semanticweb&logoColor=7EE787" alt="RAG pipeline" />
+        <img src="https://img.shields.io/badge/OCR_Ready-08111f?style=for-the-badge&logo=googlescholar&logoColor=FCA5A5" alt="OCR ready" />
+      </div>
+      <br />
+      <blockquote>
+        A generative AI system for querying multiple PDF documents through LLM-powered semantic search, retrieval, and document-aware answers.
+      </blockquote>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-08111f?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
         <img src="https://img.shields.io/badge/Streamlit-08111f?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
@@ -50,23 +57,33 @@ Generative AI engineer focused on building intelligent systems powered by LLMs. 
         <img src="https://img.shields.io/badge/PyMuPDF-08111f?style=flat-square&logo=adobeacrobatreader&logoColor=FF5252" alt="PyMuPDF" />
         <img src="https://img.shields.io/badge/Tesseract_OCR-08111f?style=flat-square&logo=tesseract&logoColor=FFFFFF" alt="Tesseract OCR" />
       </p>
-      <p>
-        - RAG pipeline with LangChain<br />
-        - FAISS vector database<br />
-        - OCR support for scanned PDFs<br />
-        - Streamlit interface for interactive querying
-      </p>
+      <img src="https://img.shields.io/badge/Core_Highlights-111827?style=for-the-badge&logo=knowledgebase&logoColor=93C5FD" alt="Core highlights" />
+      <br />
+      <br />
+      <code>01</code> Retrieval-augmented generation with LangChain<br />
+      <code>02</code> FAISS vector indexing for semantic document search<br />
+      <code>03</code> OCR support for scanned PDFs and mixed sources<br />
+      <code>04</code> Streamlit UI for fast interactive querying
+      <br />
+      <br />
       <p align="center">
         <a href="https://github.com/utkarshjohari01/HeyPDF">
-          <img src="https://img.shields.io/badge/View_Repository-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="Repository button" />
+          <img height="42" src="https://img.shields.io/badge/OPEN_HEYPDF_REPOSITORY-6d28d9?style=for-the-badge&logo=github&logoColor=white" alt="HeyPDF repository button" />
         </a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">Offline Generative AI Chatbot with Ollama</h3>
-      <p align="center">
-        A full-stack offline generative AI chatbot running local LLMs for privacy-focused conversational AI.
-      </p>
+      <div align="center">
+        <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,48:0f766e,100:2563eb&height=90&section=header&text=Offline%20Ollama%20Chatbot&fontSize=26&fontColor=eaf2ff&animation=fadeIn" alt="Offline Ollama banner" />
+        <br />
+        <img src="https://img.shields.io/badge/Privacy--First_AI-08111f?style=for-the-badge&logo=shield&logoColor=67E8F9" alt="Privacy first AI" />
+        <img src="https://img.shields.io/badge/Local_LLMs-08111f?style=for-the-badge&logo=ollama&logoColor=FFFFFF" alt="Local LLMs" />
+        <img src="https://img.shields.io/badge/Full_Stack-08111f?style=for-the-badge&logo=stackblitz&logoColor=FBBF24" alt="Full stack" />
+      </div>
+      <br />
+      <blockquote>
+        A fully offline generative AI chatbot powered by local LLMs, designed for privacy-focused conversational experiences without cloud dependency.
+      </blockquote>
       <p align="center">
         <img src="https://img.shields.io/badge/Python-08111f?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
         <img src="https://img.shields.io/badge/FastAPI-08111f?style=flat-square&logo=fastapi&logoColor=00C7B7" alt="FastAPI" />
@@ -75,15 +92,18 @@ Generative AI engineer focused on building intelligent systems powered by LLMs. 
         <img src="https://img.shields.io/badge/Claude_Code-08111f?style=flat-square&logo=anthropic&logoColor=FFB86B" alt="Claude Code" />
         <img src="https://img.shields.io/badge/Local_APIs-08111f?style=flat-square&logo=insomnia&logoColor=A78BFA" alt="Local APIs" />
       </p>
-      <p>
-        - Local LLM execution<br />
-        - FastAPI backend<br />
-        - React frontend<br />
-        - Prompt engineering pipeline
-      </p>
+      <img src="https://img.shields.io/badge/System_Highlights-111827?style=for-the-badge&logo=dependabot&logoColor=67E8F9" alt="System highlights" />
+      <br />
+      <br />
+      <code>01</code> Local LLM execution for private on-device chat<br />
+      <code>02</code> FastAPI backend for scalable inference routing<br />
+      <code>03</code> React frontend for responsive conversation flows<br />
+      <code>04</code> Prompt engineering pipeline for reliable outputs
+      <br />
+      <br />
       <p align="center">
         <a href="https://github.com/utkarshjohari01/offline-ollama-chatbot">
-          <img src="https://img.shields.io/badge/View_Repository-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Repository button" />
+          <img height="42" src="https://img.shields.io/badge/OPEN_OLLAMA_CHATBOT_REPOSITORY-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Offline Ollama repository button" />
         </a>
       </p>
     </td>
@@ -97,14 +117,20 @@ Generative AI engineer focused on building intelligent systems powered by LLMs. 
 <div align="center">
 
 <a href="https://github.com/utkarshjohari01">
-  <img src="https://img.shields.io/badge/GitHub-0b1120?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img height="56" src="https://img.shields.io/badge/GitHub_Profile-0b1120?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 <a href="https://www.linkedin.com/in/utkarshjohari-ai/">
-  <img src="https://img.shields.io/badge/LinkedIn-0b1120?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  <img height="56" src="https://img.shields.io/badge/LinkedIn_Profile-0b1120?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
 </a>
 <a href="mailto:johariutkarsh06@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0b1120?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  <img height="56" src="https://img.shields.io/badge/Email_Me-0b1120?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
 </a>
+
+</div>
+
+<div align="center">
+
+<sub><b><a href="https://github.com/utkarshjohari01">GitHub</a> | <a href="https://www.linkedin.com/in/utkarshjohari-ai/">LinkedIn</a> | <a href="mailto:johariutkarsh06@gmail.com">Email</a></b></sub>
 
 </div>
 
