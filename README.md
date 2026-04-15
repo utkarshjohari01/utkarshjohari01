@@ -128,12 +128,6 @@ Generative AI engineer focused on building intelligent systems powered by LLMs. 
 
 </div>
 
-<div align="center">
-
-<sub><b><a href="https://github.com/utkarshjohari01">GitHub</a> | <a href="https://www.linkedin.com/in/utkarshjohari-ai/">LinkedIn</a> | <a href="mailto:johariutkarsh06@gmail.com">Email</a></b></sub>
-
-</div>
-
 <br />
 
 <div align="center">
