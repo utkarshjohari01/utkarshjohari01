@@ -2,7 +2,7 @@
 
 ![AI Banner](https://capsule-render.vercel.app/api?type=waving&height=320&color=0:050816,25:0b1026,55:13204a,78:4f46e5,100:7c3aed&text=Utkarsh%20Johari&fontColor=e6f1ff&fontAlignY=38&fontSize=46&desc=AI%20Engineer%20building%20intelligent%20systems%20with%20LLMs&descAlignY=58&descAlign=50&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=600&size=24&duration=3000&pause=1000&color=6EE7FF&center=true&vCenter=true&width=900&lines=AI+Engineer+building+intelligent+systems+with+LLMs)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=600&size=24&duration=3000&pause=1000&color=6EE7FF&center=true&vCenter=true&width=900&lines=Generative+AI+Engineer+%7C+LLMs+%7C+RAG+%7C+Agentic+AI)](https://git.io/typing-svg)
 
 </div>
 
